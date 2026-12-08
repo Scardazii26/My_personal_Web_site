@@ -13,12 +13,12 @@
 Criei este site pessoal para ir além do currículo estático e centralizar minha identidade profissional em um único endereço:
 
 * 🚀 **Por que criei:** Antes, meus projetos no GitHub, análises e publicações ficavam espalhados no feed do LinkedIn, dificultando uma visão rápida do meu trabalho.
-* 💡 **O que ele resolve:** Reúne meu posicionamento em **Operações, Logística e Manutenção Industrial**, meus repositórios técnicos e canais diretos de contato em uma navegação objetiva.
+* 💡 **O que ele resolve:** Reúne meu posicionamento em **Operações, Logística e Análise de Dados**, meus repositórios técnicos e canais diretos de contato em uma navegação objetiva.
 * 🤖 **Diferencial Interativo (Guia Inteligente):** Possui um assistente conversacional integrado que responde dúvidas sobre minha trajetória em linguagem natural e entrega meu **CV sob demanda** no próprio chat — sem depender de APIs externas.
 
 ---
 
-### 🧭 Estrutura do Site (Começo, Meio e Fim):
+### 🧭 Estrutura do Site:
 
 * 🏠 **Início & Sobre:** Proposta de valor direta conectando dados operacionais a decisões estratégicas.
 * 🛠️ **Hard & Soft Skills:** Competências organizadas por contexto real de aplicação (experiência profissional, eventos industriais e projetos próprios).
