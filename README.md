@@ -1,14 +1,9 @@
 <div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=My+Personal+Web+Site+%F0%9F%8C%90;Operações%2C+Logística+%26+Análise+de+Dados+%F0%9F%93%8A;Portfólio+Centralizado+%26+Guia+Interativo+%F0%9F%A4%96" alt="Typing SVG" />
-
-  <br/>
-
-  <a href="https://guilhermescarduzi.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/ACESSAR_SITE_ONLINE-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Acessar Site" />
-  </a>
-  <img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-2EA44F?style=for-the-badge" alt="Status Concluído" />
-
+  <img src="Assets/IMG_GITHUB.png" alt="Preview do Site Guilherme Scardazi" width="100%" />
+  <p align="center">
+    <a href="https://guilhermescardazi.netlify.app" target="_blank"><img src="https://img.shields.io/badge/ACESSAR_SITE_ONLINE-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Acessar Site" /></a>
+    <img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-2EA44F?style=for-the-badge" alt="Status Concluído" />
+  </p>
 </div>
 
 ---
@@ -20,10 +15,6 @@ Criei este site pessoal para ir além do currículo estático e centralizar minh
 * 🚀 **Por que criei:** Antes, meus projetos no GitHub, análises e publicações ficavam espalhados no feed do LinkedIn, dificultando uma visão rápida do meu trabalho.
 * 💡 **O que ele resolve:** Reúne meu posicionamento em **Operações, Logística e Manutenção Industrial**, meus repositórios técnicos e canais diretos de contato em uma navegação objetiva.
 * 🤖 **Diferencial Interativo (Guia Inteligente):** Possui um assistente conversacional integrado que responde dúvidas sobre minha trajetória em linguagem natural e entrega meu **CV sob demanda** no próprio chat — sem depender de APIs externas.
-
-<div align="center">
-  <img src="assets/hero.jpg" alt="Preview do Site Guilherme Scardazi" width="100%" />
-</div>
 
 ---
 
